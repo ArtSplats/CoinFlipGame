@@ -1,18 +1,18 @@
-\# Prosthetic Arm Coin Flip Game
+# Prosthetic Arm Coin Flip Game
 
 
 
-!\[Static Badge](https://img.shields.io/badge/Language-Java-Blue)
+![Static Badge](https://img.shields.io/badge/Language-Java-Blue)
 
-!\[Static Badge](https://img.shields.io/badge/IDE-Eclipse-orange)
+![Static Badge](https://img.shields.io/badge/IDE-Eclipse-orange)
 
-!\[Static Badge](https://img.shields.io/badge/Status-In%20Development-blue)
+![Static Badge](https://img.shields.io/badge/Status-In%20Development-blue)
 
-!\[Static Badge](https://img.shields.io/badge/Version%20Control-Git-red)
+![Static Badge](https://img.shields.io/badge/Version%20Control-Git-red)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -38,55 +38,55 @@ and assistive technology.
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
-\- Strengthen object-oriented programming skills
+- Strengthen object-oriented programming skills
 
-\- Implement progression based gameplay
+- Implement progression based gameplay
 
-\- Apply data structures to upgrade systems
+- Apply data structures to upgrade systems
 
-\- Develop a maintainable Java application
+- Develop a maintainable Java application
 
-\- Practice Git and Github fundamentals
+- Practice Git and Github fundamentals
 
-\- Gradually transition to full-stack development
-
-
-
-\## Current features
-
-\- Interactive console-based gameplay
-
-\- Critical hit and critical chance system
-
-\- Interactive coin upgrade menu
-
-\- Prosthetic arm upgrade pathway
-
-\- Main menu
-
-\- Randomized coin flipping
-
-\- Decreasing upgrade success probabilities
+- Gradually transition to full-stack development
 
 
 
-\### Coin Flip Rewards
+## Current features
+
+- Interactive console-based gameplay
+
+- Critical hit and critical chance system
+
+- Interactive coin upgrade menu
+
+- Prosthetic arm upgrade pathway
+
+- Main menu
+
+- Randomized coin flipping
+
+- Decreasing upgrade success probabilities
+
+
+
+### Coin Flip Rewards
 
 
 
 The player starts with a base reward of 5000 coins
 
-\-Land on heads: 1.2X the coin value
+-Land on heads: 1.2X the coin value
 
-\-Land on tails: 0.6X the coin value
+-Land on tails: 0.6X the coin value
 
 
 
-\### Money Upgrades
+### Money Upgrades
 
 
 
@@ -98,7 +98,7 @@ Base Money = 5000 + (Money Upgrade Level \* 1000)
 
 
 
-\### Critical Hit System
+### Critical Hit System
 
 
 
@@ -120,13 +120,13 @@ the multiplier by 0.05X
 
 
 
-\### Expected Reward Formula
+### Expected Reward Formula
 
 
 
-Expected Reward = Base Reward \*
+Expected Reward = Base Reward *
 
-(1 + Critical Chance \* (Critical Multiplier - 1))
+(1 + Critical Chance * (Critical Multiplier - 1))
 
 
 
@@ -136,7 +136,7 @@ over multiple coin flips and balance the game's economy.
 
 
 
-\### Upgrade Success Probability
+### Upgrade Success Probability
 
 
 
@@ -144,7 +144,7 @@ Upgrades become progressively more difficult to obtain.
 
 
 
-Success Rate = 100 - (Upgrade Level \* 10)
+Success Rate = 100 - (Upgrade Level * 10)
 
 
 
@@ -174,7 +174,7 @@ Success Rate = 100 - (Upgrade Level \* 10)
 
 
 
-\## Prosthetic Arm Upgrade Pathway
+## Prosthetic Arm Upgrade Pathway
 
 
 
@@ -190,111 +190,111 @@ Unlocking all 10 upgrades adds a 50000 bonus for your flips.
 
 
 
-\### Currently Used
+### Currently Used
 
 
 
-\- Java
+- Java
 
-\- Eclipse IDE
+- Eclipse IDE
 
-\- Git
+- Git
 
-\- GitHub
-
-
-
-\### Planned Technologies
+- GitHub
 
 
 
-\- SQL
-
-\- MySQL
-
-\- JUnit
-
-\- Spring Boot
-
-\- REST APIs
-
-\- HTML
-
-\- CSS
+### Planned Technologies
 
 
 
-\### Software Engineering Concepts
+- SQL
+
+- MySQL
+
+- JUnit
+
+- Spring Boot
+
+- REST APIs
+
+- HTML
+
+- CSS
 
 
 
-\- Object-Oriented Programming
-
-\- Encapsulation
-
-\- Classes and Objects
-
-\- Static and Instance Methods
-
-\- Method Abstraction
-
-\- Random Number Generator
-
-\- Conditional Statements
-
-\- Iteration
-
-\- Probability Algorithms
-
-\- State Management
-
-\- Version Control
+### Software Engineering Concepts
 
 
 
-\### Prerequisites
+- Object-Oriented Programming
+
+- Encapsulation
+
+- Classes and Objects
+
+- Static and Instance Methods
+
+- Method Abstraction
+
+- Random Number Generator
+
+- Conditional Statements
+
+- Iteration
+
+- Probability Algorithms
+
+- State Management
+
+- Version Control
 
 
 
-\- Eclipse IDE or another compatible IDE
-
-\- Java Development Kit (JDK)
-
-\- Git (optional)
+### Prerequisites
 
 
 
-\### Running the game
+- Eclipse IDE or another compatible IDE
+
+- Java Development Kit (JDK)
+
+- Git (optional)
 
 
 
-1\. Clone or download this repository
-
-2\. Import the project into eclipse
-
-3\. Open Main.Java
-
-4\. Click 'Run as' > Java Application
+### Running the game
 
 
 
-\### Future Development
+1. Clone or download this repository
 
-\- \[ ] Implement JUnit testing
+2. Import the project into eclipse
 
-\- \[ ] Integrate MySQL database
+3. Open Main.Java
 
-\- \[ ] Develop Spring Boot backend
-
-\- \[ ] Implement REST APIs
-
-\- \[ ] Develop web-based user interface
-
-\- \[ ] Complete technical documentation
+4. Click 'Run as' > Java Application
 
 
 
-\## About the Developer
+### Future Development
+
+- [ ] Implement JUnit testing
+
+- [ ] Integrate MySQL database
+
+- [ ] Develop Spring Boot backend
+
+- [ ] Implement REST APIs
+
+- [ ] Develop web-based user interface
+
+- [ ] Complete technical documentation
+
+
+
+## About the Developer
 
 
 
