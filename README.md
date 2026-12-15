@@ -1,6 +1,8 @@
 ### Running the Game
 
 1. Download ProstheticArmCoinFlipGame.jar.
+   - Go to Releases and click the newest version
+   - click assets and download the JAR file
 2. Open a terminal in your Downloads folder.
 3. Run the following command:
 
