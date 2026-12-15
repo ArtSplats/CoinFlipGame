@@ -1,3 +1,14 @@
+### Running the Game
+
+1. Download ProstheticArmCoinFlipGame.jar.
+2. Open a terminal in your Downloads folder.
+3. Run the following command:
+
+```bash
+java -jar ProstheticArmCoinFlipGame.jar
+```
+
+
 # Prosthetic Arm Coin Flip Game
 
 
