@@ -36,6 +36,7 @@ strengthen my software engineering skills while exploring software development
 
 and assistive technology.
 
+The Project is still in-development!
 
 
 ## Project Objectives
